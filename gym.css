@@ -44,7 +44,7 @@ header .container{
 
 .container button:hover{
     background-color: rgb(26, 25, 25) ;
-    transition-duration: .3;
+    transition-duration: .3s;
 
 
 
@@ -128,7 +128,7 @@ transition-duration:.4s ;
     background-color: rgb(255, 255, 255);
     position: fixed;
     right: 0;
-    border: solid  rgb(187, 192, 197) px;
+    border: 1px solid rgb(187, 192, 197);
     border-radius: 10px;
     display: flex;
     flex-direction: column;
@@ -291,7 +291,6 @@ font-size: 40px;
 }
 .claint-card img:hover {
     transform: scale(1.3);
-    trans
     z-index: 7;
         box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
 
@@ -612,17 +611,8 @@ footer span{
     color: #E55556;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+#Trainers .trainer-card p{
+    max-width: 200px;
+    margin-left: auto;
+    margin-right: auto;
+}
